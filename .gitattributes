@@ -1,0 +1,4 @@
+# Preserve the exact bytes of frozen Skills, manifests and evidence on checkout.
+* -text
+# The archived CSVs use their original CRLF record separators.
+*.csv whitespace=cr-at-eol
