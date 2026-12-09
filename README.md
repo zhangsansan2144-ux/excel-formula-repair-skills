@@ -66,6 +66,17 @@ python3 scripts/demo.py --output demo-output-recalculated --soffice /path/to/sof
 
 The numerical checks expect revenue 30 for the repaired row and 48 for an unchanged row. This toy demonstration is not evidence of benchmark accuracy.
 
+## Regenerate the report figures
+
+The optional entry point cited in the paper is also included:
+
+```bash
+python3 -m pip install -r requirements-report.txt
+python3 report/build_report_assets.py
+```
+
+This packaging adapter reads the released evaluation records and uses built-in Helvetica fonts instead of a machine-specific font directory. It writes the workflow/result PDFs and data snapshot under the ignored `report/paper/figures/` and `report/evidence/` directories. It does not run models or modify the course report.
+
 ## Evaluation protocol
 
 - Model: `gpt-6.1-sol`, `medium`, standard/default service tier.

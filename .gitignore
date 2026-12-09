@@ -9,3 +9,5 @@ demo-output/
 data/
 private/
 *.log
+report/paper/
+report/evidence/
