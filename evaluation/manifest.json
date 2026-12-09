@@ -1,0 +1,1285 @@
+{
+  "study": "efficient-20-v1",
+  "created_at": 1796736675.612006,
+  "seed": "a9-formal20-v1-20261208",
+  "budget": {
+    "max_tool_calls": 15,
+    "wall_seconds": 300,
+    "command_seconds": 60,
+    "max_result_chars": 8000
+  },
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "service_tier": "default",
+  "engine": "LibreOffice 26.8.3.1 082986e0cae7a351ff1aec9515dba3c453aec5c0",
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "cli_sha256": "50ab38ba21d0d9f8346f32f41848382f15b556190f3c7a07e885a4fb73e379c8",
+  "tasks": [
+    {
+      "id": "04_01",
+      "group": "04",
+      "category": "Double Counting"
+    },
+    {
+      "id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes"
+    },
+    {
+      "id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average"
+    },
+    {
+      "id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References"
+    },
+    {
+      "id": "04_08",
+      "group": "04",
+      "category": "Index Match"
+    },
+    {
+      "id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References"
+    },
+    {
+      "id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch"
+    },
+    {
+      "id": "06_03",
+      "group": "06",
+      "category": "Errors"
+    },
+    {
+      "id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average"
+    },
+    {
+      "id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References"
+    },
+    {
+      "id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions"
+    },
+    {
+      "id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References"
+    },
+    {
+      "id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch"
+    },
+    {
+      "id": "09_01",
+      "group": "09",
+      "category": "Double Counting"
+    },
+    {
+      "id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes"
+    },
+    {
+      "id": "09_03",
+      "group": "09",
+      "category": "Errors"
+    },
+    {
+      "id": "09_07",
+      "group": "09",
+      "category": "Index Match"
+    },
+    {
+      "id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions"
+    },
+    {
+      "id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References"
+    },
+    {
+      "id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch"
+    }
+  ],
+  "eligible_metadata": [
+    {
+      "id": "04_01",
+      "group": "04",
+      "category": "Double Counting"
+    },
+    {
+      "id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes"
+    },
+    {
+      "id": "04_03",
+      "group": "04",
+      "category": "Errors"
+    },
+    {
+      "id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average"
+    },
+    {
+      "id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References"
+    },
+    {
+      "id": "04_07",
+      "group": "04",
+      "category": "Incorrect Sign Conventions"
+    },
+    {
+      "id": "04_08",
+      "group": "04",
+      "category": "Index Match"
+    },
+    {
+      "id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References"
+    },
+    {
+      "id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch"
+    },
+    {
+      "id": "06_01",
+      "group": "06",
+      "category": "Double Counting"
+    },
+    {
+      "id": "06_02",
+      "group": "06",
+      "category": "Embedded Hardcodes"
+    },
+    {
+      "id": "06_03",
+      "group": "06",
+      "category": "Errors"
+    },
+    {
+      "id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average"
+    },
+    {
+      "id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References"
+    },
+    {
+      "id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions"
+    },
+    {
+      "id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References"
+    },
+    {
+      "id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch"
+    },
+    {
+      "id": "09_01",
+      "group": "09",
+      "category": "Double Counting"
+    },
+    {
+      "id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes"
+    },
+    {
+      "id": "09_03",
+      "group": "09",
+      "category": "Errors"
+    },
+    {
+      "id": "09_05",
+      "group": "09",
+      "category": "Incorrect Average"
+    },
+    {
+      "id": "09_06",
+      "group": "09",
+      "category": "Incorrect Cross Sheet References"
+    },
+    {
+      "id": "09_07",
+      "group": "09",
+      "category": "Index Match"
+    },
+    {
+      "id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions"
+    },
+    {
+      "id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References"
+    },
+    {
+      "id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch"
+    }
+  ],
+  "selection": {
+    "eligible_subsets": 2520,
+    "selected_subset_hash": "0022898056f36ec6698825335b53dbd4a68ee8fd5fdf99801ca2dafedc0308fa"
+  },
+  "group_quotas": {
+    "04": 7,
+    "06": 6,
+    "09": 7
+  },
+  "selection_rule": "Among subsets with 7/6/7 workbook quotas and 2-3 items per category, choose minimum SHA256(seed:selection:sorted IDs).",
+  "jobs": [
+    {
+      "key": "04_02-bare-r1",
+      "task_id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "04_02-v1-r1",
+      "task_id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "04_02-v2-r1",
+      "task_id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_05-bare-r1",
+      "task_id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "04_05-v2-r1",
+      "task_id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_05-v1-r1",
+      "task_id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_10-v1-r1",
+      "task_id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_10-bare-r1",
+      "task_id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "09_10-v2-r1",
+      "task_id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_06-v1-r1",
+      "task_id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "04_06-v2-r1",
+      "task_id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_06-bare-r1",
+      "task_id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "09_02-v2-r1",
+      "task_id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "09_02-bare-r1",
+      "task_id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "09_02-v1-r1",
+      "task_id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "06_10-v2-r1",
+      "task_id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "06_10-v1-r1",
+      "task_id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "06_10-bare-r1",
+      "task_id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "06_06-bare-r1",
+      "task_id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "06_06-v1-r1",
+      "task_id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "06_06-v2-r1",
+      "task_id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_09-bare-r1",
+      "task_id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "04_09-v2-r1",
+      "task_id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_09-v1-r1",
+      "task_id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_07-v1-r1",
+      "task_id": "09_07",
+      "group": "09",
+      "category": "Index Match",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_07-bare-r1",
+      "task_id": "09_07",
+      "group": "09",
+      "category": "Index Match",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "09_07-v2-r1",
+      "task_id": "09_07",
+      "group": "09",
+      "category": "Index Match",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "09_08-v1-r1",
+      "task_id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_08-v2-r1",
+      "task_id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "09_08-bare-r1",
+      "task_id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "06_05-v2-r1",
+      "task_id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "06_05-bare-r1",
+      "task_id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "06_05-v1-r1",
+      "task_id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "06_03-v2-r1",
+      "task_id": "06_03",
+      "group": "06",
+      "category": "Errors",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "06_03-v1-r1",
+      "task_id": "06_03",
+      "group": "06",
+      "category": "Errors",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "06_03-bare-r1",
+      "task_id": "06_03",
+      "group": "06",
+      "category": "Errors",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "04_10-bare-r1",
+      "task_id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "04_10-v1-r1",
+      "task_id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "04_10-v2-r1",
+      "task_id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "09_03-bare-r1",
+      "task_id": "09_03",
+      "group": "09",
+      "category": "Errors",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "09_03-v2-r1",
+      "task_id": "09_03",
+      "group": "09",
+      "category": "Errors",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "09_03-v1-r1",
+      "task_id": "09_03",
+      "group": "09",
+      "category": "Errors",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_09-v1-r1",
+      "task_id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_09-bare-r1",
+      "task_id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "09_09-v2-r1",
+      "task_id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_08-v1-r1",
+      "task_id": "04_08",
+      "group": "04",
+      "category": "Index Match",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "04_08-v2-r1",
+      "task_id": "04_08",
+      "group": "04",
+      "category": "Index Match",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_08-bare-r1",
+      "task_id": "04_08",
+      "group": "04",
+      "category": "Index Match",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "04_01-v2-r1",
+      "task_id": "04_01",
+      "group": "04",
+      "category": "Double Counting",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "04_01-bare-r1",
+      "task_id": "04_01",
+      "group": "04",
+      "category": "Double Counting",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "04_01-v1-r1",
+      "task_id": "04_01",
+      "group": "04",
+      "category": "Double Counting",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_01-v2-r1",
+      "task_id": "09_01",
+      "group": "09",
+      "category": "Double Counting",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "09_01-v1-r1",
+      "task_id": "09_01",
+      "group": "09",
+      "category": "Double Counting",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "09_01-bare-r1",
+      "task_id": "09_01",
+      "group": "09",
+      "category": "Double Counting",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "06_09-bare-r1",
+      "task_id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "06_09-v1-r1",
+      "task_id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "06_09-v2-r1",
+      "task_id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "06_08-bare-r1",
+      "task_id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions",
+      "arm": "bare",
+      "repeat": 1
+    },
+    {
+      "key": "06_08-v2-r1",
+      "task_id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v2",
+      "repeat": 1
+    },
+    {
+      "key": "06_08-v1-r1",
+      "task_id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v1",
+      "repeat": 1
+    },
+    {
+      "key": "06_08-v1-r2",
+      "task_id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "06_08-v2-r2",
+      "task_id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "06_08-bare-r2",
+      "task_id": "06_08",
+      "group": "06",
+      "category": "Incorrect Sign Conventions",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "06_09-v2-r2",
+      "task_id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "06_09-bare-r2",
+      "task_id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "06_09-v1-r2",
+      "task_id": "06_09",
+      "group": "06",
+      "category": "Relative vs Absolute References",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_01-v2-r2",
+      "task_id": "09_01",
+      "group": "09",
+      "category": "Double Counting",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "09_01-v1-r2",
+      "task_id": "09_01",
+      "group": "09",
+      "category": "Double Counting",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_01-bare-r2",
+      "task_id": "09_01",
+      "group": "09",
+      "category": "Double Counting",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_01-bare-r2",
+      "task_id": "04_01",
+      "group": "04",
+      "category": "Double Counting",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_01-v1-r2",
+      "task_id": "04_01",
+      "group": "04",
+      "category": "Double Counting",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "04_01-v2-r2",
+      "task_id": "04_01",
+      "group": "04",
+      "category": "Double Counting",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_08-bare-r2",
+      "task_id": "04_08",
+      "group": "04",
+      "category": "Index Match",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_08-v2-r2",
+      "task_id": "04_08",
+      "group": "04",
+      "category": "Index Match",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_08-v1-r2",
+      "task_id": "04_08",
+      "group": "04",
+      "category": "Index Match",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_09-v1-r2",
+      "task_id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_09-bare-r2",
+      "task_id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "09_09-v2-r2",
+      "task_id": "09_09",
+      "group": "09",
+      "category": "Relative vs Absolute References",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "09_03-v1-r2",
+      "task_id": "09_03",
+      "group": "09",
+      "category": "Errors",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_03-v2-r2",
+      "task_id": "09_03",
+      "group": "09",
+      "category": "Errors",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "09_03-bare-r2",
+      "task_id": "09_03",
+      "group": "09",
+      "category": "Errors",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_10-v2-r2",
+      "task_id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_10-bare-r2",
+      "task_id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_10-v1-r2",
+      "task_id": "04_10",
+      "group": "04",
+      "category": "Unit Mismatch",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "06_03-v2-r2",
+      "task_id": "06_03",
+      "group": "06",
+      "category": "Errors",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "06_03-v1-r2",
+      "task_id": "06_03",
+      "group": "06",
+      "category": "Errors",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "06_03-bare-r2",
+      "task_id": "06_03",
+      "group": "06",
+      "category": "Errors",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "06_05-bare-r2",
+      "task_id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "06_05-v1-r2",
+      "task_id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "06_05-v2-r2",
+      "task_id": "06_05",
+      "group": "06",
+      "category": "Incorrect Average",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "09_08-bare-r2",
+      "task_id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "09_08-v2-r2",
+      "task_id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "09_08-v1-r2",
+      "task_id": "09_08",
+      "group": "09",
+      "category": "Incorrect Sign Conventions",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_07-v1-r2",
+      "task_id": "09_07",
+      "group": "09",
+      "category": "Index Match",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_07-bare-r2",
+      "task_id": "09_07",
+      "group": "09",
+      "category": "Index Match",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "09_07-v2-r2",
+      "task_id": "09_07",
+      "group": "09",
+      "category": "Index Match",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_09-v1-r2",
+      "task_id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "04_09-v2-r2",
+      "task_id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_09-bare-r2",
+      "task_id": "04_09",
+      "group": "04",
+      "category": "Relative vs Absolute References",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "06_06-v2-r2",
+      "task_id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "06_06-bare-r2",
+      "task_id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "06_06-v1-r2",
+      "task_id": "06_06",
+      "group": "06",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "06_10-v2-r2",
+      "task_id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "06_10-v1-r2",
+      "task_id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "06_10-bare-r2",
+      "task_id": "06_10",
+      "group": "06",
+      "category": "Unit Mismatch",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "09_02-bare-r2",
+      "task_id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "09_02-v1-r2",
+      "task_id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_02-v2-r2",
+      "task_id": "09_02",
+      "group": "09",
+      "category": "Embedded Hardcodes",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_06-bare-r2",
+      "task_id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_06-v2-r2",
+      "task_id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_06-v1-r2",
+      "task_id": "04_06",
+      "group": "04",
+      "category": "Incorrect Cross Sheet References",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_10-v1-r2",
+      "task_id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "09_10-bare-r2",
+      "task_id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "09_10-v2-r2",
+      "task_id": "09_10",
+      "group": "09",
+      "category": "Unit Mismatch",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_05-v1-r2",
+      "task_id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average",
+      "arm": "v1",
+      "repeat": 2
+    },
+    {
+      "key": "04_05-v2-r2",
+      "task_id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_05-bare-r2",
+      "task_id": "04_05",
+      "group": "04",
+      "category": "Incorrect Average",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_02-v2-r2",
+      "task_id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes",
+      "arm": "v2",
+      "repeat": 2
+    },
+    {
+      "key": "04_02-bare-r2",
+      "task_id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes",
+      "arm": "bare",
+      "repeat": 2
+    },
+    {
+      "key": "04_02-v1-r2",
+      "task_id": "04_02",
+      "group": "04",
+      "category": "Embedded Hardcodes",
+      "arm": "v1",
+      "repeat": 2
+    }
+  ],
+  "split_sha256": "77186ef92d7f8d4a982a9c9df6982bd72d8456ce964bc3bec2e684d131ed2630",
+  "dataset_sha256": "217f73179be93137f0c56e33c926e2ac9501398b6db506d2f14c017912d06d1c",
+  "code_sha256": {
+    "efficient_study.py": "e5f2577b64006ac52c81715084e0f0a4e0f9597a594e73b5f3d94307818c05fc",
+    "efficient_runner.py": "50f841bcdf2601532bf9bd43ccf7568ee7bfa2b27122f4fd00cd70fcd8bc20aa",
+    "efficient_model_client.py": "ba0183fdd1eadd29581e07dfecdb0b3c7d9a3454bd40beda9a10b88e32e4bd36"
+  },
+  "skill_sha256": {
+    "v1": {
+      "SKILL.md": "896a183f998ea9e23bc2655ef5579dc3ba101cee29c68533f885eef0dfbcecd2",
+      "agents/openai.yaml": "05258f0e325e4f1f8e7507065e0d9717b064cf73d4b1ff786eb202836183c147",
+      "references/example.md": "a07180687b2a0dc8a0afed01210d95f09a6ebb92bd509ccf1692dc27558dbf00",
+      "scripts/repair_tools.py": "79f58c8f339c54c15503c9177148bb7286ca89b17624f676bf0361b09ad750f6"
+    },
+    "v2": {
+      "SKILL.md": "5f29f3440b86e70c19ab2e61611e1ba4cd4d3c7922c0a3769a665ce890791f03",
+      "agents/openai.yaml": "b54b472be5934e68eea881c9ef7640f4d76dd5c34a85d1863e76edfa023d9559",
+      "references/example.md": "b412224df2227fb16a94179b870a7f13c44c0827541c8a9d3cf05e100963c4ce",
+      "scripts/repair_tools.py": "79f58c8f339c54c15503c9177148bb7286ca89b17624f676bf0361b09ad750f6",
+      "scripts/review_tools.py": "c3c6a5f1c9ca9336a266ee245f38bfd6212fe8dd7bd3f8e0f6a8fab5271b08e7"
+    }
+  },
+  "upstream_sha256": {
+    "local-validation/upstream/evaluation/chart_capture_lo.py": "cc26b249e12fb09e401e08fdfcb8fffc7f75ea41c7af7a4a55c17206f026082c",
+    "local-validation/upstream/evaluation/datatables.py": "1e23052c4069981f77ec967a7abfc18a5bfcc97f5c0da13ce65dca9b07744b46",
+    "local-validation/upstream/evaluation/evaluation.py": "de58e68b630d4a30facd80e274159c9833be5afda09a13d8ad586d6e456a5c70",
+    "local-validation/upstream/evaluation/open_spreadsheet.py": "fabd90f3686612070d346451e165c5a319772c81267da8b6487461aab2b33403",
+    "local-validation/upstream/evaluation/recalc.py": "1863f0439988a8ac6f8a4b6ba3450f8eba6d3294065dee13fbe9e023b0820d00",
+    "local-validation/upstream/evaluation/root_failures.py": "8ad699d8115a873e77d21e77e9fb4ffb32302a50807b4366bc330a4b7d6c7ca4",
+    "local-validation/upstream/evaluation/run_visual_vlm_checklist_eval.py": "130ef1fd178dbab63cf4db2ac0f084215ce0b56ca3f24492d946faa89886a7ac",
+    "local-validation/upstream/evaluation/test_comparison_mode.py": "0761f9c5ebbedf8a69b98b83d5a00c7b7d3ed9bd44ce0c514d0e0ba3f403b0ff",
+    "local-validation/upstream/evaluation/test_root_failures.py": "2b4453f25119392c8174f3d358bd80d1df239dbb34f2f425b6f3accae34ed061",
+    "local-validation/upstream/harbor/oracle/apply_edits.py": "519011bdf7ee60977bade3195f38d93381b46cd19f4abb3284e61a0e357a65b8",
+    "local-validation/upstream/harbor/oracle/apply_gsheets.py": "151fb99e5babdaef476db6372121a5d6aa200a2cea3aac9f8649871a740d53f4",
+    "local-validation/upstream/harbor/oracle/break_tables.py": "105c353e0790e077677fde1ba7f1b37f5161ff9d4aba29ba2835d8a10fd14ced",
+    "local-validation/upstream/harbor/sanitize_input.py": "e0dcc1e0163a4dff808bdd24a818dccf267bcd0b187dae41372c826ce29f7386",
+    "local-validation/upstream/harbor/sanitize_package.py": "b896debd485d3d92a7805aefe00442147268a0c54d903604b279eda576e94036",
+    "local-validation/upstream/harbor/unused_strings.py": "fcf8307c30a65d4964bb200055bfe1bc9cdb8dc15ead23c4e22e96a78810e9ed"
+  },
+  "protocol_sha256": "53b2715aecfcd3f5c928c62f54eb8c138279fee86982f1799b90e5cfa7c41825",
+  "validation_sha256": "a011bd9f8812ed592f8670b0d065be273a72cdfe548a6f63a82df5ce18ffeb03",
+  "preflight_sha256": "49b9e91dad491f9263709b1d3f0ec94846809e78976ffbcdfc5974d42b9aece0",
+  "selection_source_sha256": "1a345f4b5e84ee4e82375633edb984193942c128339260b824428267edfd9f7e",
+  "prior_paused_study": {
+    "phase": "paused_by_user",
+    "completed_submissions": 4,
+    "interrupted_job": "04_05-v2-r1",
+    "interrupted_trial": "007895733bd04813",
+    "scored": false,
+    "model_process_closed": true,
+    "reason": "User requested pause to reduce Codex quota consumption",
+    "time": 1796736241.6532822
+  },
+  "user_amendments": {
+    "skip_development_calibration": true,
+    "do_not_check_quota": true,
+    "batch_size": 6
+  },
+  "no_submission_policy": "Budget exhausted or normally finished without submission is task failure 0; no fabricated cell score.",
+  "infrastructure_policy": "Stop on model/transport/config faults; preserve all attempts. No automatic model retry. Resume after a diagnosed infrastructure failure may create at most one explicit fresh replacement per job; never replace task failures.",
+  "grading_policy": "No test references extracted until every planned model job has a terminal valid outcome; score only sealed artifacts. One logged fresh evaluator retry allowed for infrastructure errors.",
+  "limitation": "20 task prompts from only 3 workbook groups; repeats are not new independent tasks. Local LibreOffice adaptation, not official environment."
+}

@@ -1,0 +1,9 @@
+{
+  "created_at": 1796794544.8874218,
+  "adapter_sha256": "d4c49c301b54de8abe4039ca5d0c99861ae014e56f38ecb093b8fc8452363106",
+  "reason": "Frozen wrapper incorrectly classified ordinary scored cell mismatches as infrastructure errors.",
+  "change": "Accept Regression/Modification error at messages only with corresponding cell failure evidence; retain missing, ungraded and unknown error checks.",
+  "scope": "All 115 submitted artifacts, same rule for all arms. No inference reruns. No changes to upstream scores or thresholds.",
+  "original_errors_preserved": true,
+  "frozen_hashes_verified": true
+}

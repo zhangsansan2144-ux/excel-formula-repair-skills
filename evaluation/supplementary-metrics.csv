@@ -1,0 +1,4 @@
+arm,planned_runs,submitted_runs,primary_passes,primary_pass_rate,target_only_complete_runs,target_only_complete_rate,target_score_macro_mean_all_runs_missing_as_zero,target_score_macro_mean_submitted_runs
+bare,40,36,0.0,0.0,2,0.05,0.3975825,0.4417583333333333
+v1,40,40,17.0,0.425,19,0.475,0.8419975000000001,0.8419975000000001
+v2,40,39,10.0,0.25,11,0.275,0.7384975,0.7574333333333333

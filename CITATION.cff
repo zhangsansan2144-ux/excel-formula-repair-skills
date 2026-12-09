@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using its Skills or released evaluation records."
+title: "Repair Without Redesign: Evaluating Agent Skills for Excel Formula Debugging"
+type: software
+version: 1.0.0
+date-released: 2026-12-09
+authors:
+  - family-names: LI
+    given-names: MEI
+  - family-names: LIU
+    given-names: Qiuyi
+  - family-names: HE
+    given-names: YUAN
+repository-code: "https://github.com/zhangsansan2144-ux/excel-formula-repair-skills"

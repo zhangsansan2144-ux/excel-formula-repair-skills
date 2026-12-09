@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel Formula Repair v2"
+  short_description: "Check repair evidence and formula copy semantics"
+  default_prompt: "Use $excel-formula-repair-v2 to repair this workbook with evidence-backed minimal edits and verify its formulas and copy behavior."

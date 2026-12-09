@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel Formula Repair"
+  short_description: "Repair formula defects with minimal, verified edits"
+  default_prompt: "Use $excel-formula-repair to locate and minimally repair formula errors in this workbook, then verify the changes."

@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "file": "archive/controller/efficient_study.py",
+      "original_sha256": "e5f2577b64006ac52c81715084e0f0a4e0f9597a594e73b5f3d94307818c05fc",
+      "public_sha256": "e5f2577b64006ac52c81715084e0f0a4e0f9597a594e73b5f3d94307818c05fc",
+      "redaction": null,
+      "purpose": "Historical implementation reference; not the portable entry point."
+    },
+    {
+      "file": "archive/controller/efficient_runner.py",
+      "original_sha256": "50f841bcdf2601532bf9bd43ccf7568ee7bfa2b27122f4fd00cd70fcd8bc20aa",
+      "public_sha256": "0c4154868bf9d336013f9fc34abba60a816f82949de793c1c9a5c06ca73840bd",
+      "redaction": "One user-specific runtime path replaced by <LOCAL_RUNTIME>.",
+      "purpose": "Historical implementation reference; not the portable entry point."
+    },
+    {
+      "file": "archive/controller/efficient_model_client.py",
+      "original_sha256": "ba0183fdd1eadd29581e07dfecdb0b3c7d9a3454bd40beda9a10b88e32e4bd36",
+      "public_sha256": "ba0183fdd1eadd29581e07dfecdb0b3c7d9a3454bd40beda9a10b88e32e4bd36",
+      "redaction": null,
+      "purpose": "Historical implementation reference; not the portable entry point."
+    },
+    {
+      "file": "archive/controller/resume_efficient_grading.py",
+      "original_sha256": "d4c49c301b54de8abe4039ca5d0c99861ae014e56f38ecb093b8fc8452363106",
+      "public_sha256": "d4c49c301b54de8abe4039ca5d0c99861ae014e56f38ecb093b8fc8452363106",
+      "redaction": null,
+      "purpose": "Historical implementation reference; not the portable entry point."
+    },
+    {
+      "file": "archive/controller/analyze_efficient_study.py",
+      "original_sha256": "6b6a27dae2692ff24610271bd77462de63475c712c4e038523e5d53d6ce0e020",
+      "public_sha256": "6b6a27dae2692ff24610271bd77462de63475c712c4e038523e5d53d6ce0e020",
+      "redaction": null,
+      "purpose": "Historical implementation reference; not the portable entry point."
+    },
+    {
+      "file": "archive/controller/supplementary_metrics.py",
+      "original_sha256": "7bd2c1733cfa5409419518c91e9bba2fc6e6cd2407fdb47e9ac2ba98abe7f46a",
+      "public_sha256": "7bd2c1733cfa5409419518c91e9bba2fc6e6cd2407fdb47e9ac2ba98abe7f46a",
+      "redaction": null,
+      "purpose": "Historical implementation reference; not the portable entry point."
+    }
+  ],
+  "note": "The original frozen manifest refers to original source hashes. Only the historical runner path is redacted; scripts/reproduce.py is the portable public statistics entry point. Frozen Skill files are byte-identical."
+}

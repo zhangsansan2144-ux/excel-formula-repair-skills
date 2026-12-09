@@ -1,0 +1,54 @@
+{
+  "analysis_type": "post_hoc_supplementary_descriptive",
+  "source_results_sha256": "31aeb24e6dbca69f1557d02fa12b776ee025b25751ec334d919e3af0f9010c23",
+  "model_calls": 0,
+  "regrading": false,
+  "primary_endpoint_unchanged": true,
+  "definitions": {
+    "primary_pass_rate": "Frozen local-adaptation benchmark score, unchanged; 40 planned runs per arm.",
+    "target_only_complete_rate": "Target modification score is 1 and zero modification failures; ignores regression preservation. Added post hoc; NOT official full-task pass rate.",
+    "target_score_macro_mean_all_runs_missing_as_zero": "Mean per-run modification score across 40 runs; four bare and one v2 non-submissions receive zero for this derived aggregate only. Their raw cell scores remain null.",
+    "target_score_macro_mean_submitted_runs": "Mean per-run modification score conditional on submission; denominators differ across arms."
+  },
+  "limitations": [
+    "Modification checks include dependent values and sometimes labels or structural cells; they are not counts of independently repaired root formulas.",
+    "Per-run modification ratios are upstream rounded values.",
+    "20 tasks from three workbook groups, each repeated twice; 40 runs are not 40 independent tasks.",
+    "Target-only success omits collateral damage and cannot replace the frozen primary endpoint."
+  ],
+  "summary": [
+    {
+      "arm": "bare",
+      "planned_runs": 40,
+      "submitted_runs": 36,
+      "primary_passes": 0.0,
+      "primary_pass_rate": 0.0,
+      "target_only_complete_runs": 2,
+      "target_only_complete_rate": 0.05,
+      "target_score_macro_mean_all_runs_missing_as_zero": 0.3975825,
+      "target_score_macro_mean_submitted_runs": 0.4417583333333333
+    },
+    {
+      "arm": "v1",
+      "planned_runs": 40,
+      "submitted_runs": 40,
+      "primary_passes": 17.0,
+      "primary_pass_rate": 0.425,
+      "target_only_complete_runs": 19,
+      "target_only_complete_rate": 0.475,
+      "target_score_macro_mean_all_runs_missing_as_zero": 0.8419975000000001,
+      "target_score_macro_mean_submitted_runs": 0.8419975000000001
+    },
+    {
+      "arm": "v2",
+      "planned_runs": 40,
+      "submitted_runs": 39,
+      "primary_passes": 10.0,
+      "primary_pass_rate": 0.25,
+      "target_only_complete_runs": 11,
+      "target_only_complete_rate": 0.275,
+      "target_score_macro_mean_all_runs_missing_as_zero": 0.7384975,
+      "target_score_macro_mean_submitted_runs": 0.7574333333333333
+    }
+  ]
+}

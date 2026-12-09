@@ -1,0 +1,3 @@
+# Only needed for the Skill helpers and synthetic demo.
+# scripts/reproduce.py uses the Python standard library only.
+openpyxl==3.1.5

@@ -1,0 +1,9 @@
+{
+  "frozen_protocol_code_skills_data_versions_verified": true,
+  "all_120_models_closed": true,
+  "exactly_20_heldout_tasks": true,
+  "same_six_input_copies_per_task": true,
+  "input_prompt_skill_submission_hashes_verified": true,
+  "scoring_after_all_inference": true,
+  "missing_submission_is_failure_without_fabricated_cell_score": true
+}

@@ -1,0 +1,10 @@
+{
+  "original_workspace_files": {
+    "experiment/efficient-20/manifest.json": "b1553cfe46c69928fb59ffd7fcdc8c955be481f23ba1beee4cc30fe09f6e0a48",
+    "experiment/efficient-20/results.json": "31aeb24e6dbca69f1557d02fa12b776ee025b25751ec334d919e3af0f9010c23",
+    "experiment/efficient-20/analysis.json": "14b32a0c3333c7e4c5a16dbe80def120b41473886ccd848204a935282d926ec2",
+    "experiment/efficient-20/PROTOCOL.md": "53b2715aecfcd3f5c928c62f54eb8c138279fee86982f1799b90e5cfa7c41825",
+    "experiment/efficient-20/supplementary-metrics.json": "0e3a3a2d46136d80e97a2f7a944f5d3c6e58fbb7eb59a70741a7b7b9d0ed69c0"
+  },
+  "frozen_skills_byte_identical": true
+}

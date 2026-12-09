@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "created_date": "2026-12-08",
+  "seed": "a9-ssb2-split-v1-20261208",
+  "selection_method": "Sort workbook groups other than 01 by SHA256(seed + colon + group); first 3 test, next 1 plus 01 dev, remainder reserve. Exclude color tasks by filename metadata, before any results.",
+  "dataset_sha256": "217f73179be93137f0c56e33c926e2ac9501398b6db506d2f14c017912d06d1c",
+  "source_manifest_sha256": "c8e42509ac0d9296a6e4ab9f66b6cf21195c242e41c31737d18b6736e17dbeb0",
+  "groups": {
+    "dev": [
+      "01",
+      "03"
+    ],
+    "test": [
+      "06",
+      "09",
+      "04"
+    ],
+    "reserve": [
+      "08",
+      "10",
+      "02",
+      "07",
+      "05"
+    ]
+  },
+  "counts": {
+    "dev": 18,
+    "excluded_nonformula": 10,
+    "reserve": 45,
+    "test": 26
+  },
+  "known_exposed_groups": [
+    "01"
+  ],
+  "tasks": [
+    {
+      "id": "01_01",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_02",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_03",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_04",
+      "workbook_group": "01",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "01_05",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_06",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_07",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_08",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_09",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "01_10",
+      "workbook_group": "01",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_01",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_02",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_03",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_04",
+      "workbook_group": "02",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "02_05",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_06",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_07",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_08",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_09",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "02_10",
+      "workbook_group": "02",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_01",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_02",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_03",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_04",
+      "workbook_group": "03",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "03_05",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_06",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_07",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_08",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_09",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "03_10",
+      "workbook_group": "03",
+      "split": "dev",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_01",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_02",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_03",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_04",
+      "workbook_group": "04",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "04_05",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_06",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_07",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_08",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_09",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "04_10",
+      "workbook_group": "04",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_01",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_02",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_03",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_04",
+      "workbook_group": "05",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "05_05",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_06",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_07",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_08",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_09",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "05_10",
+      "workbook_group": "05",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_01",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_02",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_03",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_04",
+      "workbook_group": "06",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "06_05",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_06",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_08",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_09",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "06_10",
+      "workbook_group": "06",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_01",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_02",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_03",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_04",
+      "workbook_group": "07",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "07_05",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_06",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_07",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_08",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_09",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "07_10",
+      "workbook_group": "07",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_01",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_02",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_03",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_04",
+      "workbook_group": "08",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "08_05",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_06",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_07",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_08",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_09",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "08_10",
+      "workbook_group": "08",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_01",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_02",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_03",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_04",
+      "workbook_group": "09",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "09_05",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_06",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_07",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_08",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_09",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "09_10",
+      "workbook_group": "09",
+      "split": "test",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_01",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_02",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_03",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_04",
+      "workbook_group": "10",
+      "split": "excluded_nonformula",
+      "exclusion_reason": "formatting/color task outside formula-repair scope"
+    },
+    {
+      "id": "10_05",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_06",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_07",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_08",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_09",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    },
+    {
+      "id": "10_10",
+      "workbook_group": "10",
+      "split": "reserve",
+      "exclusion_reason": null
+    }
+  ]
+}

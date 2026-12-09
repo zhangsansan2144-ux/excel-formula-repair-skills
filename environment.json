@@ -1,0 +1,24 @@
+{
+  "experiment_date": "2026-12-08 to 2026-12-09",
+  "platform": "macOS 13.5, Apple M1, 8 CPU cores, 8 GiB RAM",
+  "python": "3.12.16",
+  "openpyxl": "3.1.5",
+  "tqdm": "4.67.1",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "service_tier": "default",
+  "model_access": "Existing ChatGPT sign-in through Codex app-server; no additional API key.",
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "cli_sha256": "50ab38ba21d0d9f8346f32f41848382f15b556190f3c7a07e885a4fb73e379c8",
+  "libreoffice": "LibreOffice 26.8.3.1 082986e0cae7a351ff1aec9515dba3c453aec5c0",
+  "budget": {
+    "max_tool_calls": 15,
+    "wall_seconds": 300,
+    "command_seconds": 60,
+    "max_result_chars": 8000
+  },
+  "upstream_commit": "3f71185636520f659f1edf303bd1b4d5451bb46b",
+  "dataset_sha256": "217f73179be93137f0c56e33c926e2ac9501398b6db506d2f14c017912d06d1c",
+  "sampling_seed": "Not configurable. Two independent fresh sessions per condition/task. The manifest seed controls task selection and ordering only.",
+  "inference_replay": "Requires compatible hosted model and original CLI/macOS environment; bitwise repeatability is not claimed."
+}
